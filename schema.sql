@@ -36,10 +36,3 @@ INSERT INTO items (name, description, category, location_found, date_found, is_c
   ('Student ID card', 'Name on card: A. Bekele', 'documents', 'Lecture Hall B', '2026-11-04', 1),
   ('Calculus textbook', 'Stewart, 8th edition', 'books', 'Study Room 4', '2026-11-05', 0),
   ('Blue backpack', 'Contains a notebook and a water bottle', 'bags', 'Main gate', '2026-11-06', 0);
-
--- ---------- Queries used by the API (all parameterised in the code) ----------
--- SELECT * FROM items ORDER BY date_found DESC, id DESC;
--- SELECT * FROM items WHERE id = ?;
--- INSERT INTO items (name, description, category, location_found, date_found, is_claimed) VALUES (?, ?, ?, ?, ?, ?);
--- UPDATE items SET name = ?, description = ?, category = ?, location_found = ?, date_found = ?, is_claimed = ? WHERE id = ?;
--- DELETE FROM items WHERE id = ?;
